@@ -1,1 +1,9 @@
-{"release_tag":"v3.0.14","version":"3.0.14","channel":"R41_COMERCIAL","sha256":"daf753d6a2183dfd83630d064df029851a6c89ec9957d84075f2724126dbe802","size_bytes":44655353,"url":"https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.14/Instalador_CUNIMIG_3.0.14.exe","notes":"Novedades acumuladas de CUNIMIG:\n\n- Eliminacion automatica de sincronizaciones antiguas, conservando la ultima confirmada y las necesarias para Cloud Plus.\n- Limite de 10 MB por documento adjunto.\n- Presentacion simplificada de documentos y tamanos en MB.\n- Impresion del libro de visitas y registro de entrada/salida.\n- Escala de impresion ajustable.\n- Inicio y acceso maximizados con memoria del tamano de ventana.\n- Distribucion adaptable de los botones de Inicio.\n- Correccion del cierre del programa y procesos en segundo plano.\n- Preguntas frecuentes y formulas del programa en Ayuda.\n- Descripcion detallada de los cambios pendientes de sincronizacion.\n- Visualizacion de valores anteriores y nuevos.\n- Eliminacion de registros innecesarios del calendario.\n- Mejor resaltado del menu lateral.\n- Formulario de bandas adaptable con botones siempre visibles.\n- Ficha de control de explotacion en castellano por defecto."}
+{
+    "version":  "3.0.15",
+    "channel":  "R41_COMERCIAL",
+    "sha256":  "1c468d5a6af1015924ef175712aee36e6028c71c2d933d6d00db55fd92860892",
+    "release_tag":  "v3.0.15",
+    "size_bytes":  44828578,
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.15/Instalador_CUNIMIG_3.0.15.exe",
+    "notes":  "Nueva version CUNIMIG 3.0.15:\n\n- CUNIMIG Movil para explotaciones autorizadas.\n- Publicacion automatica de datos moviles al cerrar Windows.\n- Nuevo indicador Reposicion Anual Total.\n- Correccion de la validacion de licencias.\n- Contador real de ordenadores vinculados.\n- Eliminacion del margen offline de la pantalla de licencia."
+}
