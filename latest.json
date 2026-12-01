@@ -1,9 +1,10 @@
 {
-    "version":  "3.0.15",
-    "channel":  "R41_COMERCIAL",
-    "sha256":  "1c468d5a6af1015924ef175712aee36e6028c71c2d933d6d00db55fd92860892",
-    "release_tag":  "v3.0.15",
-    "size_bytes":  44828578,
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.15/Instalador_CUNIMIG_3.0.15.exe",
-    "notes":  "Nueva version CUNIMIG 3.0.15:\n\n- CUNIMIG Movil para explotaciones autorizadas.\n- Publicacion automatica de datos moviles al cerrar Windows.\n- Nuevo indicador Reposicion Anual Total.\n- Correccion de la validacion de licencias.\n- Contador real de ordenadores vinculados.\n- Eliminacion del margen offline de la pantalla de licencia."
+  "version": "3.0.16",
+  "channel": "R41_COMERCIAL",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.16/Instalador_CUNIMIG_3.0.16.exe",
+  "sha256": "7627d917db23f95ea2509bb3021b38e3b43bdb4c5dd398ea4f97dd09c8a94b8a",
+  "size_bytes": 53984937,
+  "release_tag": "v3.0.16",
+  "notes": "CUNIMIG 3.0.16\n\n- Accesos personalizados de Inicio: archivos, enlaces web y accesos directos locales.\n- Mejoras de sincronización y de consulta desde el móvil.\n- En administración, opción Liberar PC sin desvincular el ordenador de la licencia.\n- Solicitudes de renovación y conservación de datos y mejoras de comunicación.\n- Mejoras de gestión de caducidad y recuperación mediante las copias de seguridad locales.\n- Preparación del nuevo sistema de actualización al entrar y reparación del instalador.\n\nLa eliminación automática por caducidad y la aceptación legal obligatoria permanecen desactivadas.",
+  "update_flow": "entry_v1"
 }
