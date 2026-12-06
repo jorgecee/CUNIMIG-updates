@@ -1,10 +1,10 @@
 {
-  "version": "3.0.16",
-  "channel": "R41_COMERCIAL",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.16/Instalador_CUNIMIG_3.0.16.exe",
-  "sha256": "7627d917db23f95ea2509bb3021b38e3b43bdb4c5dd398ea4f97dd09c8a94b8a",
-  "size_bytes": 53984937,
-  "release_tag": "v3.0.16",
-  "notes": "CUNIMIG 3.0.16\n\n- Accesos personalizados de Inicio: archivos, enlaces web y accesos directos locales.\n- Mejoras de sincronización y de consulta desde el móvil.\n- En administración, opción Liberar PC sin desvincular el ordenador de la licencia.\n- Solicitudes de renovación y conservación de datos y mejoras de comunicación.\n- Mejoras de gestión de caducidad y recuperación mediante las copias de seguridad locales.\n- Preparación del nuevo sistema de actualización al entrar y reparación del instalador.\n\nLa eliminación automática por caducidad y la aceptación legal obligatoria permanecen desactivadas.",
-  "update_flow": "entry_v1"
+    "version":  "3.0.17",
+    "channel":  "R41_COMERCIAL",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.17/Instalador_CUNIMIG_3.0.17.exe",
+    "sha256":  "8ea0cd7e3d76dcb5c385aa0a47ee864cdfb1d8f22e12f93b850c12a4149c7c82",
+    "size_bytes":  53996409,
+    "release_tag":  "v3.0.17",
+    "notes":  "Mejoras en la recuperacion de sesion, actualizacion y espacio estimado de instalacion.",
+    "update_flow":  "entry_v1"
 }
