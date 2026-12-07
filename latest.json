@@ -1,10 +1,10 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "channel": "R41_COMERCIAL",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.19/Instalador_CUNIMIG_3.0.19.exe",
-  "sha256": "295cd45d49c59d269e9e465e74cbb6b6165a7b946c85bb5df27ae8e126e74afd",
-  "size_bytes": 54000558,
-  "release_tag": "v3.0.19",
-  "notes": "CUNIMIG 3.0.19\n\n- Conserva las correcciones de la 3.0.18 en el actualizador automático: guardado del estado compatible con Windows PowerShell 5.1 y registro local de errores.\n- Sin cambios funcionales adicionales respecto a 3.0.18. Publicación de continuidad para validar la actualización completa desde la versión corregida.",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.20/Instalador_CUNIMIG_3.0.20.exe",
+  "sha256": "9d1133772d664966807fc6b5924f2e53d29a5131f31ff57f99349327d6b4b7f7",
+  "size_bytes": 54010375,
+  "release_tag": "v3.0.20",
+  "notes": "CUNIMIG 3.0.20 — borrador pendiente de aprobación\n\n- Correcciones de presentación en informes: cabeceras, unidades, separación entre bloques y traducción de estados internos.",
   "update_flow": "entry_v1"
 }
