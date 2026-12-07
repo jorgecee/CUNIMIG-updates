@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.17",
-    "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.17/Instalador_CUNIMIG_3.0.17.exe",
-    "sha256":  "8ea0cd7e3d76dcb5c385aa0a47ee864cdfb1d8f22e12f93b850c12a4149c7c82",
-    "size_bytes":  53996409,
-    "release_tag":  "v3.0.17",
-    "notes":  "Mejoras en la recuperacion de sesion, actualizacion y espacio estimado de instalacion.",
-    "update_flow":  "entry_v1"
+  "version": "3.0.19",
+  "channel": "R41_COMERCIAL",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.19/Instalador_CUNIMIG_3.0.19.exe",
+  "sha256": "295cd45d49c59d269e9e465e74cbb6b6165a7b946c85bb5df27ae8e126e74afd",
+  "size_bytes": 54000558,
+  "release_tag": "v3.0.19",
+  "notes": "CUNIMIG 3.0.19\n\n- Conserva las correcciones de la 3.0.18 en el actualizador automático: guardado del estado compatible con Windows PowerShell 5.1 y registro local de errores.\n- Sin cambios funcionales adicionales respecto a 3.0.18. Publicación de continuidad para validar la actualización completa desde la versión corregida.",
+  "update_flow": "entry_v1"
 }
