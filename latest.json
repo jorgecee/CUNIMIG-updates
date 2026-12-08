@@ -1,10 +1,10 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "channel": "R41_COMERCIAL",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.20/Instalador_CUNIMIG_3.0.20.exe",
-  "sha256": "9d1133772d664966807fc6b5924f2e53d29a5131f31ff57f99349327d6b4b7f7",
-  "size_bytes": 54010375,
-  "release_tag": "v3.0.20",
-  "notes": "CUNIMIG 3.0.20 — borrador pendiente de aprobación\n\n- Correcciones de presentación en informes: cabeceras, unidades, separación entre bloques y traducción de estados internos.",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.21/Instalador_CUNIMIG_3.0.21.exe",
+  "sha256": "53f058f0492bca2139c2a16bbb7ddcc9f9e985bd8dab2e8d491b3d22cf104295",
+  "size_bytes": 54012681,
+  "release_tag": "v3.0.21",
+  "notes": "Correccion de la denominacion V3 en informes y nueva vista previa/PDF de Coste/kg.",
   "update_flow": "entry_v1"
 }
