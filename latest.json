@@ -1,10 +1,10 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "channel": "R41_COMERCIAL",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.21/Instalador_CUNIMIG_3.0.21.exe",
-  "sha256": "53f058f0492bca2139c2a16bbb7ddcc9f9e985bd8dab2e8d491b3d22cf104295",
-  "size_bytes": 54012681,
-  "release_tag": "v3.0.21",
-  "notes": "Correccion de la denominacion V3 en informes y nueva vista previa/PDF de Coste/kg.",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.22/Instalador_CUNIMIG_3.0.22.exe",
+  "sha256": "857e383fbc193294222d4b4dc499bda71c022122a172fa8d83a9b0da0cf4baf6",
+  "size_bytes": 54026604,
+  "release_tag": "v3.0.22",
+  "notes": "Mejoras de seguridad y recuperacion de la licencia tras apagados inesperados. Proteccion reforzada de archivos criticos.",
   "update_flow": "entry_v1"
 }
