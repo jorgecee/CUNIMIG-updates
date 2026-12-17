@@ -1,10 +1,10 @@
 {
-  "version": "3.0.22",
-  "channel": "R41_COMERCIAL",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.22/Instalador_CUNIMIG_3.0.22.exe",
-  "sha256": "857e383fbc193294222d4b4dc499bda71c022122a172fa8d83a9b0da0cf4baf6",
-  "size_bytes": 54026604,
-  "release_tag": "v3.0.22",
-  "notes": "Mejoras de seguridad y recuperacion de la licencia tras apagados inesperados. Proteccion reforzada de archivos criticos.",
-  "update_flow": "entry_v1"
+    "version":  "3.0.23",
+    "channel":  "R41_COMERCIAL",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.23/Instalador_CUNIMIG_3.0.23.exe",
+    "sha256":  "3823b401e4da4468a7e8bbc4638ba2e712a5392a930967c0c5ae94f7d4c6d9ab",
+    "size_bytes":  56416059,
+    "release_tag":  "v3.0.23",
+    "notes":  "Actualizacion de componentes, avisos legales y fuentes de terceros.",
+    "update_flow":  "entry_v1"
 }
