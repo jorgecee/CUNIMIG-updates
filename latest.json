@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.24",
+    "version":  "3.0.25",
     "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.24/Instalador_CUNIMIG_3.0.24.exe",
-    "sha256":  "086ab02cf51b329fe200ae37445a1bde1bc3e38041c4e91c57eee89a4ac3e4ea",
-    "size_bytes":  56414873,
-    "release_tag":  "v3.0.24",
-    "notes":  "Ayuda de primera activacion y acceso directo al area de clientes.",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.25/Instalador_CUNIMIG_3.0.25.exe",
+    "sha256":  "6a927f380e649d701c63d5e6fa036f1fd091ffa549f41544359a10904990a246",
+    "size_bytes":  56432915,
+    "release_tag":  "v3.0.25",
+    "notes":  "Mejoras de primera conexion HTTPS en Windows limpio, instalacion y pantalla de acceso. Nuevas direcciones del portal y gestion de moviles.",
     "update_flow":  "entry_v1"
 }
