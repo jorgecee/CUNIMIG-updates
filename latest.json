@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.25",
+    "version":  "3.0.26",
     "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.25/Instalador_CUNIMIG_3.0.25.exe",
-    "sha256":  "6a927f380e649d701c63d5e6fa036f1fd091ffa549f41544359a10904990a246",
-    "size_bytes":  56432915,
-    "release_tag":  "v3.0.25",
-    "notes":  "Mejoras de primera conexion HTTPS en Windows limpio, instalacion y pantalla de acceso. Nuevas direcciones del portal y gestion de moviles.",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.26/Instalador_CUNIMIG_3.0.26.exe",
+    "sha256":  "1c48a5f52c0ae52c84fba81ce721fd22993f97df5d49dcf865cf858dc08305c9",
+    "size_bytes":  56442444,
+    "release_tag":  "v3.0.26",
+    "notes":  "Configuracion mas clara, alertas en espanol, identificadores comerciales de licencia y reintentos limitados ante fallos temporales de conexion.",
     "update_flow":  "entry_v1"
 }
