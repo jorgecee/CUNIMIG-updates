@@ -1,10 +1,10 @@
 {
-  "version": "3.0.27",
-  "channel": "R41_COMERCIAL",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.27/Instalador_CUNIMIG_3.0.27.exe",
-  "sha256": "5de0b60f0cbfb256b7a15750b94a95a5f49c7901c89dc4b017c80e697215feac",
-  "size_bytes": 56478373,
-  "release_tag": "v3.0.27",
-  "notes": "Calendario y plazos, vacunaciones y desparasitaciones, numeracion de bandas y restauracion de copias.",
-  "update_flow": "entry_v1"
+    "version":  "3.0.28",
+    "channel":  "R41_COMERCIAL",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.28/Instalador_CUNIMIG_3.0.28.exe",
+    "sha256":  "6634115bc478e72a2093450a9d662e7e1948b9f64bd9193f787df86746870c91",
+    "size_bytes":  56475764,
+    "release_tag":  "v3.0.28",
+    "notes":  "Plazos personalizados: siguiente aviso al completar, retirada de pendientes al borrar y repeticion por banda. Verde de Parto mas oscuro. Reinicio opcional con la misma cuenta y copia de emergencia.",
+    "update_flow":  "entry_v1"
 }
