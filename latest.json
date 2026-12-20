@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.26",
-    "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.26/Instalador_CUNIMIG_3.0.26.exe",
-    "sha256":  "1c48a5f52c0ae52c84fba81ce721fd22993f97df5d49dcf865cf858dc08305c9",
-    "size_bytes":  56442444,
-    "release_tag":  "v3.0.26",
-    "notes":  "Configuracion mas clara, alertas en espanol, identificadores comerciales de licencia y reintentos limitados ante fallos temporales de conexion.",
-    "update_flow":  "entry_v1"
+  "version": "3.0.27",
+  "channel": "R41_COMERCIAL",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.27/Instalador_CUNIMIG_3.0.27.exe",
+  "sha256": "5de0b60f0cbfb256b7a15750b94a95a5f49c7901c89dc4b017c80e697215feac",
+  "size_bytes": 56478373,
+  "release_tag": "v3.0.27",
+  "notes": "Calendario y plazos, vacunaciones y desparasitaciones, numeracion de bandas y restauracion de copias.",
+  "update_flow": "entry_v1"
 }
