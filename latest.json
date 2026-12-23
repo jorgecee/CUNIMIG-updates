@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.29",
+    "version":  "3.0.30",
     "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.29/Instalador_CUNIMIG_3.0.29.exe",
-    "sha256":  "d43bab2576c97eb0bd596f1b83326061fc23807d375343f607a23e599724744c",
-    "size_bytes":  56469379,
-    "release_tag":  "v3.0.29",
-    "notes":  "Economia e informes: corregido el cuadre de gastos para mostrar una sola vez la amortizacion de inversiones y los intereses y comisiones de prestamos, sin cambiar los importes ni los calculos.",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.30/Instalador_CUNIMIG_3.0.30.exe",
+    "sha256":  "78ff2b1041e823c7329fde184e219e03f3730d85a8cfee0cf99b0a429a2586d8",
+    "size_bytes":  56482028,
+    "release_tag":  "v3.0.30",
+    "notes":  "Informes completo y economico: desglose de todas las categorias de gasto, coste por kg y porcentaje del coste total, sin alterar los calculos; se mantienen las correcciones anteriores.",
     "update_flow":  "entry_v1"
 }
