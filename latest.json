@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.28",
+    "version":  "3.0.29",
     "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.28/Instalador_CUNIMIG_3.0.28.exe",
-    "sha256":  "6634115bc478e72a2093450a9d662e7e1948b9f64bd9193f787df86746870c91",
-    "size_bytes":  56475764,
-    "release_tag":  "v3.0.28",
-    "notes":  "Plazos personalizados: siguiente aviso al completar, retirada de pendientes al borrar y repeticion por banda. Verde de Parto mas oscuro. Reinicio opcional con la misma cuenta y copia de emergencia.",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.29/Instalador_CUNIMIG_3.0.29.exe",
+    "sha256":  "d43bab2576c97eb0bd596f1b83326061fc23807d375343f607a23e599724744c",
+    "size_bytes":  56469379,
+    "release_tag":  "v3.0.29",
+    "notes":  "Economia e informes: corregido el cuadre de gastos para mostrar una sola vez la amortizacion de inversiones y los intereses y comisiones de prestamos, sin cambiar los importes ni los calculos.",
     "update_flow":  "entry_v1"
 }
