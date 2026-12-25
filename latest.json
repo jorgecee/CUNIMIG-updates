@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.32",
+    "version":  "3.0.33",
     "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.32/Instalador_CUNIMIG_3.0.32.exe",
-    "sha256":  "05ae7b160657ce084f02557b6802a818148cb084b2bd6e0f131fa52ebca50edb",
-    "size_bytes":  56481769,
-    "release_tag":  "v3.0.32",
-    "notes":  "Contador de alertas activas en el menu lateral; planificacion del calendario ordenable por columnas, primero las fechas mas recientes; notas historicas claras sin perder registros. Se mantienen las correcciones anteriores.",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.33/Instalador_CUNIMIG_3.0.33.exe",
+    "sha256":  "9f89c10f46aaa80357726c83a4eaae5d7f1132c1d9d2652c8e0606d9c7acdb49",
+    "size_bytes":  56488816,
+    "release_tag":  "v3.0.33",
+    "notes":  "Interfaz: los datos de las tablas se muestran centrados en sus columnas de forma uniforme. Se mantienen los calculos, registros y correcciones anteriores.",
     "update_flow":  "entry_v1"
 }
