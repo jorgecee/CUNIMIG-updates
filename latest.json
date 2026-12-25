@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.30",
+    "version":  "3.0.31",
     "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.30/Instalador_CUNIMIG_3.0.30.exe",
-    "sha256":  "78ff2b1041e823c7329fde184e219e03f3730d85a8cfee0cf99b0a429a2586d8",
-    "size_bytes":  56482028,
-    "release_tag":  "v3.0.30",
-    "notes":  "Informes completo y economico: desglose de todas las categorias de gasto, coste por kg y porcentaje del coste total, sin alterar los calculos; se mantienen las correcciones anteriores.",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.31/Instalador_CUNIMIG_3.0.31.exe",
+    "sha256":  "a315743e078368da60cf4f8806431daede3257147f950db88277abae265cb025",
+    "size_bytes":  56470780,
+    "release_tag":  "v3.0.31",
+    "notes":  "Calendario: las nuevas tareas programadas se aplican desde su fecha de alta. Se retiran solo avisos retroactivos pendientes, conservando actuaciones realizadas y vencimientos validos. Se mantienen las correcciones anteriores.",
     "update_flow":  "entry_v1"
 }
