@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.31",
+    "version":  "3.0.32",
     "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.31/Instalador_CUNIMIG_3.0.31.exe",
-    "sha256":  "a315743e078368da60cf4f8806431daede3257147f950db88277abae265cb025",
-    "size_bytes":  56470780,
-    "release_tag":  "v3.0.31",
-    "notes":  "Calendario: las nuevas tareas programadas se aplican desde su fecha de alta. Se retiran solo avisos retroactivos pendientes, conservando actuaciones realizadas y vencimientos validos. Se mantienen las correcciones anteriores.",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.32/Instalador_CUNIMIG_3.0.32.exe",
+    "sha256":  "05ae7b160657ce084f02557b6802a818148cb084b2bd6e0f131fa52ebca50edb",
+    "size_bytes":  56481769,
+    "release_tag":  "v3.0.32",
+    "notes":  "Contador de alertas activas en el menu lateral; planificacion del calendario ordenable por columnas, primero las fechas mas recientes; notas historicas claras sin perder registros. Se mantienen las correcciones anteriores.",
     "update_flow":  "entry_v1"
 }
