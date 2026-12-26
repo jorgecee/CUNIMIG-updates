@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.34",
-    "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.34/Instalador_CUNIMIG_3.0.34.exe",
-    "sha256":  "dbfe62452418b62a833c0e6f88b5b071b2322f9ff28de129082bf2c0eb26107c",
-    "size_bytes":  56485389,
-    "release_tag":  "v3.0.34",
-    "notes":  "Copias y adjuntos verificados antes de sustituir el respaldo anterior; restauracion conserva usuarios y explotacion destino; alertas de financiacion interanuales y sin duplicados; IVA uniforme; cifrado de credenciales locales con Windows; retirada del traslado completo antiguo.",
-    "update_flow":  "entry_v1"
+  "version": "3.0.35",
+  "channel": "R41_COMERCIAL",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.35/Instalador_CUNIMIG_3.0.35.exe",
+  "sha256": "664b57f1b4c0bbcb196bed55e1e1160aa1c370f6df891f69aab949a7e20f5402",
+  "size_bytes": 58063265,
+  "release_tag": "v3.0.35",
+  "notes": "Seguridad: impide abrir o sincronizar una copia antigua tras interrumpir una descarga; conserva cambios locales pendientes. Refuerzo de permisos, apertura segura de adjuntos y depuracion de codigo obsoleto. Sin cambios en la sincronizacion ni Cloud Plus.",
+  "update_flow": "entry_v1"
 }
