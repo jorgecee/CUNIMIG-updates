@@ -1,10 +1,10 @@
 {
-    "version":  "3.0.33",
+    "version":  "3.0.34",
     "channel":  "R41_COMERCIAL",
-    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.33/Instalador_CUNIMIG_3.0.33.exe",
-    "sha256":  "9f89c10f46aaa80357726c83a4eaae5d7f1132c1d9d2652c8e0606d9c7acdb49",
-    "size_bytes":  56488816,
-    "release_tag":  "v3.0.33",
-    "notes":  "Interfaz: los datos de las tablas se muestran centrados en sus columnas de forma uniforme. Se mantienen los calculos, registros y correcciones anteriores.",
+    "url":  "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.34/Instalador_CUNIMIG_3.0.34.exe",
+    "sha256":  "dbfe62452418b62a833c0e6f88b5b071b2322f9ff28de129082bf2c0eb26107c",
+    "size_bytes":  56485389,
+    "release_tag":  "v3.0.34",
+    "notes":  "Copias y adjuntos verificados antes de sustituir el respaldo anterior; restauracion conserva usuarios y explotacion destino; alertas de financiacion interanuales y sin duplicados; IVA uniforme; cifrado de credenciales locales con Windows; retirada del traslado completo antiguo.",
     "update_flow":  "entry_v1"
 }
