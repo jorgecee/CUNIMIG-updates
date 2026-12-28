@@ -1,10 +1,10 @@
 {
-  "version": "3.0.36",
+  "size_bytes": 66108444,
+  "sha256": "b58f44b3762ca69d125aa400a56e2a98d8fddc35b65b5a3b1c91ffe6c5dc2fb0",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.37/Instalador_CUNIMIG_3.0.37.exe",
+  "update_flow": "entry_v1",
+  "version": "3.0.37",
+  "release_tag": "v3.0.37",
   "channel": "R41_COMERCIAL",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.36/Instalador_CUNIMIG_3.0.36.exe",
-  "sha256": "ded14b2f89c0e060f04339e87fffdb7bd9ee69efee7ce53341b3ae6a6f154015",
-  "size_bytes": 58098718,
-  "release_tag": "v3.0.36",
-  "notes": "Sincronización eficiente de datos y adjuntos, restauraciones verificadas y mejoras de seguridad y fiabilidad.",
-  "update_flow": "entry_v1"
+  "notes": "Seis idiomas (castellano, gallego, catalán, portugués, francés e italiano), mejoras de presentación, informes y ajuste manual de columnas. La sincronización y Cloud Plus conservan el sistema de la 3.0.36."
 }
