@@ -1,10 +1,10 @@
 {
-  "version": "3.0.35",
+  "version": "3.0.36",
   "channel": "R41_COMERCIAL",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.35/Instalador_CUNIMIG_3.0.35.exe",
-  "sha256": "664b57f1b4c0bbcb196bed55e1e1160aa1c370f6df891f69aab949a7e20f5402",
-  "size_bytes": 58063265,
-  "release_tag": "v3.0.35",
-  "notes": "Seguridad: impide abrir o sincronizar una copia antigua tras interrumpir una descarga; conserva cambios locales pendientes. Refuerzo de permisos, apertura segura de adjuntos y depuracion de codigo obsoleto. Sin cambios en la sincronizacion ni Cloud Plus.",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.36/Instalador_CUNIMIG_3.0.36.exe",
+  "sha256": "ded14b2f89c0e060f04339e87fffdb7bd9ee69efee7ce53341b3ae6a6f154015",
+  "size_bytes": 58098718,
+  "release_tag": "v3.0.36",
+  "notes": "Sincronización eficiente de datos y adjuntos, restauraciones verificadas y mejoras de seguridad y fiabilidad.",
   "update_flow": "entry_v1"
 }
