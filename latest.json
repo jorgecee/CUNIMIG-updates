@@ -1,10 +1,10 @@
 {
-  "size_bytes": 66118438,
-  "sha256": "f4a4fcbe2f7e643e0ebd59c500e6cace18127eb0efd65af898b30de81ee697a9",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.38/Instalador_CUNIMIG_3.0.38.exe",
+  "size_bytes": 66126098,
+  "sha256": "0dcafc19990ab31078186f8f0b7850ac0174ab83bb2dd1fd1bf564bf062d6a34",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.39/Instalador_CUNIMIG_3.0.39.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.38",
-  "release_tag": "v3.0.38",
+  "version": "3.0.39",
+  "release_tag": "v3.0.39",
   "channel": "R41_COMERCIAL",
-  "notes": "Calendario: círculo para el día de hoy y contorno verde turquesa para el día seleccionado, sin ocultar el color de las tareas."
+  "notes": "Gastos: facturas adjuntas opcionales, desde archivo o escáner de Windows, con sincronización y copias existentes."
 }
