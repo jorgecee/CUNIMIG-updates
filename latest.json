@@ -1,10 +1,10 @@
 {
-  "size_bytes": 66145408,
-  "sha256": "acae64e1e2da3cda2f495cf2293c1a71004e24f048e294d0df032c87235faa8f",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.40/Instalador_CUNIMIG_3.0.40.exe",
+  "size_bytes": 66154061,
+  "sha256": "49ab60c93e4b1c1ac5667fe432755086e9ee402fac05c9eb714bbfad6e28ed39",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.41/Instalador_CUNIMIG_3.0.41.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.40",
-  "release_tag": "v3.0.40",
+  "version": "3.0.41",
+  "release_tag": "v3.0.41",
   "channel": "R41_COMERCIAL",
-  "notes": "Gastos: conversión automática de las facturas escaneadas a PDF optimizado, también con imágenes grandes o de formatos diferentes."
+  "notes": "Alertas: los plazos personalizados abren la actuación concreta en el calendario para poder marcarla como realizada, sin cambiar la regla del plazo. Gastos: mejora de la apertura del asistente de escaneo y limpieza local segura de facturas retiradas después de una sincronización confirmada."
 }
