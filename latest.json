@@ -1,10 +1,10 @@
 {
-  "size_bytes": 66108444,
-  "sha256": "b58f44b3762ca69d125aa400a56e2a98d8fddc35b65b5a3b1c91ffe6c5dc2fb0",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.37/Instalador_CUNIMIG_3.0.37.exe",
+  "size_bytes": 66118438,
+  "sha256": "f4a4fcbe2f7e643e0ebd59c500e6cace18127eb0efd65af898b30de81ee697a9",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.38/Instalador_CUNIMIG_3.0.38.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.37",
-  "release_tag": "v3.0.37",
+  "version": "3.0.38",
+  "release_tag": "v3.0.38",
   "channel": "R41_COMERCIAL",
-  "notes": "Seis idiomas (castellano, gallego, catalán, portugués, francés e italiano), mejoras de presentación, informes y ajuste manual de columnas. La sincronización y Cloud Plus conservan el sistema de la 3.0.36."
+  "notes": "Calendario: círculo para el día de hoy y contorno verde turquesa para el día seleccionado, sin ocultar el color de las tareas."
 }
