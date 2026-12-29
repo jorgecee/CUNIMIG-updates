@@ -1,10 +1,10 @@
 {
-  "size_bytes": 66126098,
-  "sha256": "0dcafc19990ab31078186f8f0b7850ac0174ab83bb2dd1fd1bf564bf062d6a34",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.39/Instalador_CUNIMIG_3.0.39.exe",
+  "size_bytes": 66145408,
+  "sha256": "acae64e1e2da3cda2f495cf2293c1a71004e24f048e294d0df032c87235faa8f",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.40/Instalador_CUNIMIG_3.0.40.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.39",
-  "release_tag": "v3.0.39",
+  "version": "3.0.40",
+  "release_tag": "v3.0.40",
   "channel": "R41_COMERCIAL",
-  "notes": "Gastos: facturas adjuntas opcionales, desde archivo o escáner de Windows, con sincronización y copias existentes."
+  "notes": "Gastos: conversión automática de las facturas escaneadas a PDF optimizado, también con imágenes grandes o de formatos diferentes."
 }
