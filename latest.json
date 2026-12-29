@@ -1,10 +1,10 @@
 {
-  "size_bytes": 66184940,
-  "sha256": "3cfe331467f2862cbc6eb90e90b825ca40fd309f87f1c9963ab2aaf5a637a390",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.42/Instalador_CUNIMIG_3.0.42.exe",
+  "size_bytes": 66226543,
+  "sha256": "50cbcc9e17a0e1767be79b92e0ab0049c76987d841a38d6e8369e38995d2a427",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.43/Instalador_CUNIMIG_3.0.43.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.42",
-  "release_tag": "v3.0.42",
+  "version": "3.0.43",
+  "release_tag": "v3.0.43",
   "channel": "R41_COMERCIAL",
-  "notes": "Ventas: facturas adjuntas opcionales y escaneo en carne, particulares, estiércol y venta de inversiones. Nuevo apartado Otras ventas, con inversiones vinculadas y otros bienes sin duplicar ingresos. Limpieza local segura de facturas también al confirmar un cierre sin cambios."
+  "notes": "Preparación para la consulta móvil nativa de CUNIMIG; activación controlada desde el área de clientes. Se conservan permisos y la sincronización."
 }
