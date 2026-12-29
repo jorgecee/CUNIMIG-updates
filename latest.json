@@ -1,10 +1,10 @@
 {
-  "size_bytes": 66154061,
-  "sha256": "49ab60c93e4b1c1ac5667fe432755086e9ee402fac05c9eb714bbfad6e28ed39",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.41/Instalador_CUNIMIG_3.0.41.exe",
+  "size_bytes": 66184940,
+  "sha256": "3cfe331467f2862cbc6eb90e90b825ca40fd309f87f1c9963ab2aaf5a637a390",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.42/Instalador_CUNIMIG_3.0.42.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.41",
-  "release_tag": "v3.0.41",
+  "version": "3.0.42",
+  "release_tag": "v3.0.42",
   "channel": "R41_COMERCIAL",
-  "notes": "Alertas: los plazos personalizados abren la actuación concreta en el calendario para poder marcarla como realizada, sin cambiar la regla del plazo. Gastos: mejora de la apertura del asistente de escaneo y limpieza local segura de facturas retiradas después de una sincronización confirmada."
+  "notes": "Ventas: facturas adjuntas opcionales y escaneo en carne, particulares, estiércol y venta de inversiones. Nuevo apartado Otras ventas, con inversiones vinculadas y otros bienes sin duplicar ingresos. Limpieza local segura de facturas también al confirmar un cierre sin cambios."
 }
