@@ -1,17 +1,17 @@
 {
-  "size_bytes": 66240670,
-  "sha256": "f49d88b5f8fbb9d71d8a2e588d6e49ce81a51b7168a9ca3a89c1ab70ce318f96",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.44/Instalador_CUNIMIG_3.0.44.exe",
+  "size_bytes": 66253463,
+  "sha256": "2ce9968567052a66175a2c375f2bc3e1b6318d4424bad42f985446c699b6c600",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.45/Instalador_CUNIMIG_3.0.45.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.44",
-  "release_tag": "v3.0.44",
+  "version": "3.0.45",
+  "release_tag": "v3.0.45",
   "channel": "R41_COMERCIAL",
-  "notes": "Gastos: corregida la creación de un gasto desde una categoría ya seleccionada, sin crear categorías duplicadas.",
+  "notes": "Facturas: vincula un documento ya guardado a varios gastos o ventas sin volver a escanearlo ni duplicar el archivo.",
   "notes_i18n": {
-    "gl": "Gastos: corrixida a creación dun gasto desde unha categoría xa seleccionada, sen crear categorías duplicadas.",
-    "ca": "Despeses: corregida la creació d'una despesa des d'una categoria ja seleccionada, sense crear categories duplicades.",
-    "pt": "Despesas: corrigida a criação de uma despesa a partir de uma categoria já selecionada, sem criar categorias duplicadas.",
-    "fr": "Dépenses : correction de la création d'une dépense à partir d'une catégorie déjà sélectionnée, sans créer de catégories en double.",
-    "it": "Spese: corretta la creazione di una spesa da una categoria già selezionata, senza creare categorie duplicate."
+    "gl": "Facturas: vincula un documento xa gardado a varios gastos ou vendas sen volver escanealo nin duplicar o arquivo.",
+    "ca": "Factures: vincula un document ja desat a diverses despeses o vendes sense tornar-lo a escanejar ni duplicar el fitxer.",
+    "pt": "Faturas: associa um documento já guardado a várias despesas ou vendas sem voltar a digitalizá-lo nem duplicar o ficheiro.",
+    "fr": "Factures : associe un document déjà enregistré à plusieurs dépenses ou ventes, sans le numériser à nouveau ni dupliquer le fichier.",
+    "it": "Fatture: collega un documento già salvato a più spese o vendite senza ripetere la scansione né duplicare il file."
   }
 }
