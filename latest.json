@@ -1,17 +1,17 @@
 {
-  "size_bytes": 66253463,
-  "sha256": "2ce9968567052a66175a2c375f2bc3e1b6318d4424bad42f985446c699b6c600",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.45/Instalador_CUNIMIG_3.0.45.exe",
+  "size_bytes": 66295655,
+  "sha256": "98464d1f2cffec359116805d3cd3e47357512d60e3817a3182bb5457ec26c990",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.46/Instalador_CUNIMIG_3.0.46.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.45",
-  "release_tag": "v3.0.45",
+  "version": "3.0.46",
+  "release_tag": "v3.0.46",
   "channel": "R41_COMERCIAL",
-  "notes": "Facturas: vincula un documento ya guardado a varios gastos o ventas sin volver a escanearlo ni duplicar el archivo.",
+  "notes": "Nuevo informe completo de ventas, logotipo en la impresión de los libros y buscador de adjuntos con renombrado sin duplicar archivos.",
   "notes_i18n": {
-    "gl": "Facturas: vincula un documento xa gardado a varios gastos ou vendas sen volver escanealo nin duplicar o arquivo.",
-    "ca": "Factures: vincula un document ja desat a diverses despeses o vendes sense tornar-lo a escanejar ni duplicar el fitxer.",
-    "pt": "Faturas: associa um documento já guardado a várias despesas ou vendas sem voltar a digitalizá-lo nem duplicar o ficheiro.",
-    "fr": "Factures : associe un document déjà enregistré à plusieurs dépenses ou ventes, sans le numériser à nouveau ni dupliquer le fichier.",
-    "it": "Fatture: collega un documento già salvato a più spese o vendite senza ripetere la scansione né duplicare il file."
+    "gl": "Novo informe completo de vendas, logotipo na impresión dos libros e buscador de anexos con cambio de nome sen duplicar arquivos.",
+    "ca": "Nou informe complet de vendes, logotip en la impressió dels llibres i cercador d'adjunts amb canvi de nom sense duplicar fitxers.",
+    "pt": "Novo relatório completo de vendas, logótipo na impressão dos livros e pesquisa de anexos com alteração do nome sem duplicar ficheiros.",
+    "fr": "Nouveau rapport complet des ventes, logo sur les impressions des registres et recherche des pièces jointes avec renommage sans duplication de fichiers.",
+    "it": "Nuovo rapporto completo sulle vendite, logo nella stampa dei registri e ricerca degli allegati con ridenominazione senza duplicare i file."
   }
 }
