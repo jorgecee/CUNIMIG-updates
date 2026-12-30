@@ -1,10 +1,17 @@
 {
-  "size_bytes": 66226543,
-  "sha256": "50cbcc9e17a0e1767be79b92e0ab0049c76987d841a38d6e8369e38995d2a427",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.43/Instalador_CUNIMIG_3.0.43.exe",
+  "size_bytes": 66240670,
+  "sha256": "f49d88b5f8fbb9d71d8a2e588d6e49ce81a51b7168a9ca3a89c1ab70ce318f96",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.44/Instalador_CUNIMIG_3.0.44.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.43",
-  "release_tag": "v3.0.43",
+  "version": "3.0.44",
+  "release_tag": "v3.0.44",
   "channel": "R41_COMERCIAL",
-  "notes": "Preparación para la consulta móvil nativa de CUNIMIG; activación controlada desde el área de clientes. Se conservan permisos y la sincronización."
+  "notes": "Gastos: corregida la creación de un gasto desde una categoría ya seleccionada, sin crear categorías duplicadas.",
+  "notes_i18n": {
+    "gl": "Gastos: corrixida a creación dun gasto desde unha categoría xa seleccionada, sen crear categorías duplicadas.",
+    "ca": "Despeses: corregida la creació d'una despesa des d'una categoria ja seleccionada, sense crear categories duplicades.",
+    "pt": "Despesas: corrigida a criação de uma despesa a partir de uma categoria já selecionada, sem criar categorias duplicadas.",
+    "fr": "Dépenses : correction de la création d'une dépense à partir d'une catégorie déjà sélectionnée, sans créer de catégories en double.",
+    "it": "Spese: corretta la creazione di una spesa da una categoria già selezionata, senza creare categorie duplicate."
+  }
 }
