@@ -1,17 +1,17 @@
 {
-  "size_bytes": 66295655,
-  "sha256": "98464d1f2cffec359116805d3cd3e47357512d60e3817a3182bb5457ec26c990",
-  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.46/Instalador_CUNIMIG_3.0.46.exe",
+  "size_bytes": 66300237,
+  "sha256": "e2239a64c9bedfe7d1794cbc9e53f55046b1cb556bf659283d1b0aa655422cd7",
+  "url": "https://github.com/jorgecee/CUNIMIG-updates/releases/download/v3.0.47/Instalador_CUNIMIG_3.0.47.exe",
   "update_flow": "entry_v1",
-  "version": "3.0.46",
-  "release_tag": "v3.0.46",
+  "version": "3.0.47",
+  "release_tag": "v3.0.47",
   "channel": "R41_COMERCIAL",
-  "notes": "Nuevo informe completo de ventas, logotipo en la impresión de los libros y buscador de adjuntos con renombrado sin duplicar archivos.",
+  "notes": "Resumen anual: ventas agrupadas junto a Economía sin repetir el desglose. Filtros de ventas compatibles con fechas históricas.",
   "notes_i18n": {
-    "gl": "Novo informe completo de vendas, logotipo na impresión dos libros e buscador de anexos con cambio de nome sen duplicar arquivos.",
-    "ca": "Nou informe complet de vendes, logotip en la impressió dels llibres i cercador d'adjunts amb canvi de nom sense duplicar fitxers.",
-    "pt": "Novo relatório completo de vendas, logótipo na impressão dos livros e pesquisa de anexos com alteração do nome sem duplicar ficheiros.",
-    "fr": "Nouveau rapport complet des ventes, logo sur les impressions des registres et recherche des pièces jointes avec renommage sans duplication de fichiers.",
-    "it": "Nuovo rapporto completo sulle vendite, logo nella stampa dei registri e ricerca degli allegati con ridenominazione senza duplicare i file."
+    "gl": "Resumo anual: vendas agrupadas xunto a Economía sen repetir a desagregación. Filtros de vendas compatibles con datas históricas.",
+    "ca": "Resum anual: vendes agrupades al costat d'Economia sense repetir el desglossament. Filtres de vendes compatibles amb dates històriques.",
+    "pt": "Resumo anual: vendas agrupadas junto de Economia sem repetir a discriminação. Filtros de vendas compatíveis com datas históricas.",
+    "fr": "Bilan annuel : ventes regroupées à côté d'Économie sans répéter le détail. Filtres de ventes compatibles avec les dates historiques.",
+    "it": "Riepilogo annuale: vendite raggruppate accanto a Economia senza ripetere il dettaglio. Filtri di vendita compatibili con le date storiche."
   }
 }
